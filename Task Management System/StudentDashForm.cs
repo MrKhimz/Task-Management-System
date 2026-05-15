@@ -9,13 +9,18 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Task_Management_System.AdminUC
+namespace Task_Management_System
 {
-    public partial class AllTasksUserControl : DevExpress.XtraEditors.XtraUserControl
+    public partial class StudentDashForm : DevExpress.XtraEditors.XtraForm
     {
-        public AllTasksUserControl()
+        public StudentDashForm()
         {
             InitializeComponent();
+        }
+
+        private void lblUserRole_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -58,71 +58,35 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="AdminDashboardForm.cs">
+    <Compile Include="AdminDashForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="AdminDashboardForm.Designer.cs">
-      <DependentUpon>AdminDashboardForm.cs</DependentUpon>
+    <Compile Include="AdminDashForm.Designer.cs">
+      <DependentUpon>AdminDashForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Models\ActivityLogModel.cs" />
     <Compile Include="Models\ReportModel.cs" />
     <Compile Include="Models\TaskModel.cs" />
     <Compile Include="Models\UserModels.cs" />
-    <Compile Include="UserControls\AdminUC\ActivityLogsUserControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\ActivityLogsUserControl.Designer.cs">
-      <DependentUpon>ActivityLogsUserControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AllTasksUserControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AllTasksUserControl.Designer.cs">
-      <DependentUpon>AllTasksUserControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AnalyticsUserControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AnalyticsUserControl.Designer.cs">
-      <DependentUpon>AnalyticsUserControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AssignTaskUserControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\AssignTaskUserControl.Designer.cs">
-      <DependentUpon>AssignTaskUserControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\ReportsUserControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\ReportsUserControl.Designer.cs">
-      <DependentUpon>ReportsUserControl.cs</DependentUpon>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\UsersUc.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UserControls\AdminUC\UsersUc.Designer.cs">
-      <DependentUpon>UsersUc.cs</DependentUpon>
-    </Compile>
-    <Compile Include="LoginXtraForm.cs">
+    <Compile Include="StudentDashForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="LoginXtraForm.Designer.cs">
-      <DependentUpon>LoginXtraForm.cs</DependentUpon>
+    <Compile Include="StudentDashForm.Designer.cs">
+      <DependentUpon>StudentDashForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="StudentDashboard.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="StudentDashboard.Designer.cs">
-      <DependentUpon>StudentDashboard.cs</DependentUpon>
-    </Compile>
-    <EmbeddedResource Include="AdminDashboardForm.resx">
-      <DependentUpon>AdminDashboardForm.cs</DependentUpon>
+    <EmbeddedResource Include="AdminDashForm.resx">
+      <DependentUpon>AdminDashForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="LoginXtraForm.resx">
-      <DependentUpon>LoginXtraForm.cs</DependentUpon>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\licenses.licx" />
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -134,8 +98,8 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="StudentDashboard.resx">
-      <DependentUpon>StudentDashboard.cs</DependentUpon>
+    <EmbeddedResource Include="StudentDashForm.resx">
+      <DependentUpon>StudentDashForm.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="App.config" />
     <None Include="packages.config" />
